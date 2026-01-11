@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">weather app</string>
+        <string name="app_welcome">Welcome to WeatherTrack 🌦</string>
+        <string name="search_placeholder">Search</string>
+        <string name="location_icon_desc">Location</string>
+        <string name="error_fetch_weather">Unable to fetch weather. Showing previous city data.</string>
+        <string name="loading_weather">Loading the weather data</string>
+        <string name="selected_city">Selected City: %1$s</string>
+        <string name="day_today">Today</string>
+        <string name="day_tomorrow">Tomorrow</string>
+        <string name="day_after_tomorrow">Day after Tomorrow</string>
+        <string name="minute_forecast">Minute Forecast</string>
+        <string name="choose_city">Choose a city to see its weather forecast</string>
+        <string name="label_date">Date</string>
+        <string name="label_temperature">Temperature</string>
+        <string name="label_condition">Weather condition</string>
+</resources>

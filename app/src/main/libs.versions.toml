@@ -1,0 +1,10 @@
+toml
+// In gradle/libs.versions.toml
+
+[versions]
+//... existing versions
+kapt = "2.0.21" // Use the same version as your kotlin plugin
+
+[plugins]
+//... existing plugins
+kotlin-kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kapt" }
